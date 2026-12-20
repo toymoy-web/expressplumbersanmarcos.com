@@ -106,6 +106,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -173,13 +187,13 @@
 <div class="page-body">
 <div class="container layout">
 <div class="main-col">
-<div class="block block--lead"><h2>Plumbing in Rancho Coronado</h2>
+<div class="block block--lead" data-dispatch-edge="end"><h2>Plumbing in Rancho Coronado</h2>
 <p>Rancho Coronado is a residential area of San Marcos tied to the Heart of the City Specific Plan. A City of San Marcos environmental filing describes a former aggregate mining site near South Twin Oaks Valley Drive and Village Drive, planned with about 52 acres of residential use, 35 acres of park land, and roughly 117 acres of preserved open space.</p>
 <p>The filing does not give a home count, and we have not confirmed exact tract boundaries. We do not guess at them here. Call with your address and we will confirm service.</p>
 </div>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
-<div class="block"><h2>Why Open Space Matters for Plumbing</h2>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
+<div class="block" data-dispatch-edge="start" data-dispatch-receive><h2>Why Open Space Matters for Plumbing</h2>
 <p>Homes next to preserved open space and parkland often have larger landscaped slopes and more outdoor irrigation. That raises the odds of a buried irrigation or hose bib leak that shows up as a wet patch or a higher water bill.</p>
 <p>A leak detection visit can separate an irrigation problem from a leak in the house supply line.</p>
 </div>

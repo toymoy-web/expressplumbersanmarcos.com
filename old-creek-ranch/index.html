@@ -106,6 +106,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -173,13 +187,13 @@
 <div class="page-body">
 <div class="container layout">
 <div class="main-col">
-<div class="block block--lead"><h2>Plumbing in Old Creek Ranch</h2>
+<div class="block block--lead" data-dispatch-edge="end"><h2>Plumbing in Old Creek Ranch</h2>
 <p>Old Creek Ranch is a residential community in San Marcos near the corner of Rancho Santa Fe Road and Melrose Avenue. A 2013 builder press release describes its Magnolia section as 195 townhome condominiums with two to four bedrooms and two-car garages from Cornerstone Communities.</p>
 <p>That housing type shapes the plumbing questions worth asking. Attached homes share walls, ceilings, and sometimes floors with neighbors. A small leak in one unit can reach the next one. This page covers what that means in practice and how to get help.</p>
 </div>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
-<div class="block"><h2>Shared Walls Change the Stakes</h2>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
+<div class="block" data-dispatch-edge="start" data-dispatch-receive><h2>Shared Walls Change the Stakes</h2>
 <p>In a detached house, a slow leak mostly costs the owner. In an attached townhome, water can travel into a neighboring unit or a shared wall cavity. That makes fast shutoff and a clear diagnosis more valuable.</p>
 <p>Know where your unit shutoff valve is before you need it. Check under sinks and near the water heater for a stop valve. If you cannot find a unit shutoff, ask your HOA or property manager where the building valves are. We do not know your association rules, so confirm what is yours to repair and what the association handles.</p>
 </div>

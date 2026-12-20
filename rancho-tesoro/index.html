@@ -104,6 +104,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -171,13 +185,13 @@
 <div class="page-body">
 <div class="container layout">
 <div class="main-col">
-<div class="block block--lead"><h2>Plumbing in Rancho Tesoro</h2>
+<div class="block block--lead" data-dispatch-edge="end"><h2>Plumbing in Rancho Tesoro</h2>
 <p>Rancho Tesoro is a newer master-planned residential community in San Marcos developed by Brookfield Residential. It is governed by the Rancho Tesoro Community Association.</p>
 <p>We have not confirmed its exact boundaries, home count, or year of each tract, so this page sticks to what applies to newer HOA-governed homes in general.</p>
 </div>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
-<div class="block"><h2>Working Within an HOA</h2>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
+<div class="block" data-dispatch-edge="start" data-dispatch-receive><h2>Working Within an HOA</h2>
 <p>Many HOA communities set rules about exterior work, shared utilities, and contractor access. We do not know the Rancho Tesoro association rules, so ask the association before work that touches exterior lines or common areas.</p>
 <p>Inside the home, the plumbing is generally the owner responsibility, but check your governing documents.</p>
 </div>

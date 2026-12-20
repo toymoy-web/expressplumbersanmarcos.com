@@ -114,6 +114,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -192,8 +206,8 @@
 <p>Oceanside is farther out than Escondido, Vista, or Carlsbad. We quote a real arrival window when you call and not a standard promise.</p></div>
 <div class="steps-wrap"><p class="eyebrow">How a visit works</p><div class="steps"><div class="step"><h3>Call the 24/7 line</h3><p>Tell us what is happening in Oceanside and we send the nearest available plumber.</p></div><div class="step"><h3>We diagnose first</h3><p>We find the real cause before any price is quoted, so there are no surprises.</p></div><div class="step"><h3>Repair or replace</h3><p>You get plain options for repair or replacement, then the fix done properly.</p></div></div></div>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
-<div class="block block--alert"><span class="alert-tag">Emergency steps</span><h2>If You Have a Burst Pipe or Active Leak in Oceanside</h2>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
+<div class="block block--alert" data-dispatch-edge="start" data-dispatch-receive><span class="alert-tag">Emergency steps</span><h2>If You Have a Burst Pipe or Active Leak in Oceanside</h2>
 <ul class="checklist">
 <li>Shut the closest valve, or the home's main, to slow the water right away.</li>
 <li>Phone (760) 986-1999, and tell dispatch whether water is still running.</li>
