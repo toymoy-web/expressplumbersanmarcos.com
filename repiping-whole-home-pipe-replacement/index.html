@@ -8,7 +8,7 @@
 <link href="https://expressplumbersanmarcos.com/repiping-whole-home-pipe-replacement/" rel="canonical"/>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="/assets/css/style.css" rel="stylesheet"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="/assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="/assets/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/assets/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
@@ -132,6 +132,25 @@
   ]
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-layout-readback">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .7rem}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid white;border-radius:.5rem;background:#2b2e66;color:white;font-weight:750;line-height:1.25;text-decoration:none}}.service-close{margin:clamp(1.5rem,4vw,3rem) auto;width:min(68rem,calc(100% - 2.5rem));box-sizing:border-box;padding:clamp(1rem,3vw,1.5rem);background:#edf0fb;color:#242446;border:1px solid #c4cbe4;border-radius:.65rem}.service-close p{margin:0 0 .85rem;color:inherit}.service-close a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem 1rem;box-sizing:border-box;border-radius:.4rem;font-weight:750;color:white;background:#2b2e66;text-decoration:none}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -184,6 +203,8 @@
 <div class="hero-grid">
 <div class="hero-copy">
 <h1>Repiping &amp; Whole-Home Pipe Replacement in San Marcos, CA</h1>
+<div class="service-hero-early-call"><a class="water-call-compact" href="tel:+17609861999">Call (760) 986-1999</a></div>
+<p class="service-hero-intake">When you call about repiping, tell us which rooms are affected and whether leaks or low pressure keep coming back.</p>
 <p class="lead">Repiping replaces a home's aging or failing water lines rather than patching leak after leak in the same worn-out system. It's a bigger job than a single repair, but for a home with recurring leaks on old galvanized or copper, it's often the point where continuing to patch stops making financial sense.</p>
 <div class="hero-actions"><a class="btn" href="tel:+17609861999">Call (760) 986-1999</a></div>
 <span class="badge-alt">📞 24/7 Emergency Line Open</span>
@@ -204,6 +225,13 @@
 <div class="block block--lead"><h2>How We Diagnose the Problem</h2>
 <p>The first question is always what's actually in the walls: galvanized steel, copper, or an older generation of plastic pipe, and how old it is relative to its typical service life. Homes in San Marcos's more established neighborhoods are more likely to still have original galvanized or copper runs, which corrode and develop pinhole leaks from the inside, often in more than one spot at a time, which is the real signal that a repipe, not another spot repair, is the right call.</p></div>
 <div class="steps-wrap"><p class="eyebrow">How a visit works</p><div class="steps"><div class="step"><h3>Call the 24/7 line</h3><p>Describe the repiping &amp; whole-home pipe replacement problem and we book the earliest visit.</p></div><div class="step"><h3>We diagnose first</h3><p>A plumber finds the actual cause first, so the scope and price are clear before work begins.</p></div><div class="step"><h3>Repair or replace</h3><p>You get plain options, a firm explanation, and the work done properly.</p></div></div></div>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Wondering whether to repipe?</strong><p class="body-dispatch-text">Tell us what keeps failing and whether the issue affects one room or the whole house.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-r0" aria-labelledby="leadsmart-intake-r0-title">
+<h2 id="leadsmart-intake-r0-title">Repiping, corroded pipes and supply manifolds</h2>
+<p>Ask about whole-house repiping or replacing part of a failing copper, PEX, galvanized or polybutylene system. Note visible corrosion, previous breaks and whether the work includes pipe insulation or a water manifold replacement. If the material may be lead near the meter or public connection, identify the service line first and check who owns that part.</p>
+</section>
 <div class="block block--signs"><h2>Signs You Need This Service</h2>
 <ul class="checklist">
 <li>More than one pinhole leak on the same supply line within a year or two</li><li>Discolored or rust-tinted water, especially right after the water's been off</li><li>Noticeably low water pressure that's gradually worsened over months or years</li><li>Visible corrosion or greenish staining on exposed copper fittings</li><li>A home built before the 1980s that's never had its original supply lines replaced</li>
@@ -292,6 +320,8 @@
 </div>
 </div>
 </section>
+
+<section class="service-close" aria-label="Closing call for this service"><p><strong>Wondering whether to repipe?</strong> Tell us what keeps failing and whether the issue affects one room or the whole house.</p><a href="tel:+17609861999">Call (760) 986-1999</a></section>
 </main>
 <section class="coverage-map-section">
 <div class="container">

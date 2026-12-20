@@ -8,7 +8,7 @@
 <link href="https://expressplumbersanmarcos.com/rancho-coronado/" rel="canonical"/>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="/assets/css/style.css" rel="stylesheet"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="/assets/img/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="/assets/img/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/assets/img/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
@@ -97,6 +97,15 @@
   ]
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -168,6 +177,8 @@
 <p>Rancho Coronado is a residential area of San Marcos tied to the Heart of the City Specific Plan. A City of San Marcos environmental filing describes a former aggregate mining site near South Twin Oaks Valley Drive and Village Drive, planned with about 52 acres of residential use, 35 acres of park land, and roughly 117 acres of preserved open space.</p>
 <p>The filing does not give a home count, and we have not confirmed exact tract boundaries. We do not guess at them here. Call with your address and we will confirm service.</p>
 </div>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17609861999">Call (760) 986-1999</a></section>
 <div class="block"><h2>Why Open Space Matters for Plumbing</h2>
 <p>Homes next to preserved open space and parkland often have larger landscaped slopes and more outdoor irrigation. That raises the odds of a buried irrigation or hose bib leak that shows up as a wet patch or a higher water bill.</p>
 <p>A leak detection visit can separate an irrigation problem from a leak in the house supply line.</p>
